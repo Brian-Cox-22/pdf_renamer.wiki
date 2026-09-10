@@ -93,3 +93,8 @@ def get_files_info(working_directory, directory="."):
 Not all of that is relevent, but ~2/3 is reusable so that's nice
 
 
+It looks like pypdf will probably work for me - I will probably use the version with image support in case I have a future use for that
+
+I need the PdfReader object, and I know that many of these pdfs would fail the "strict = true" requirement, so I have to deal with that.
+
+The information I want is going to be in the PDF metadata (when it's present): https://pypdf.readthedocs.io/en/latest/user/metadata.html
