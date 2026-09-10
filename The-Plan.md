@@ -98,3 +98,4 @@ It looks like pypdf will probably work for me - I will probably use the version 
 I need the PdfReader object, and I know that many of these pdfs would fail the "strict = true" requirement, so I have to deal with that.
 
 The information I want is going to be in the PDF metadata (when it's present): https://pypdf.readthedocs.io/en/latest/user/metadata.html
+IF it isn't present, then I'm going to need to get it from the body of the text. To do that, I need to first make sure that the text is OCR'd. I can use the PdfReader object to try getting text. IF that fails, then run an OCR library on the PDF. How to get from that to a reliable author, date, title I haven't figured out yet.
